@@ -1,0 +1,105 @@
+# NAME: direct
+# DESC: LAN / LocalSend / Bing / Chinese mainland apps -> DIRECT
+# TYPE: Shadowrocket remote rule set
+# USE:  RULE-SET,https://raw.githubusercontent.com/<USER>/shadowrocket-rules/main/direct.list,DIRECT
+# NOTE: one rule per line, "TYPE,value[,no-resolve]"; no policy name inside this file
+# UPDATED: 2026-12-06
+
+# ===== 1. LAN and LocalSend (IPv4) =====
+IP-CIDR,10.0.0.0/8,no-resolve
+IP-CIDR,172.16.0.0/12,no-resolve
+IP-CIDR,192.168.0.0/16,no-resolve
+IP-CIDR,169.254.0.0/16,no-resolve
+IP-CIDR,127.0.0.0/8,no-resolve
+IP-CIDR,224.0.0.0/4,no-resolve
+IP-CIDR,255.255.255.255/32,no-resolve
+
+# ===== 2. LAN and LocalSend (IPv6) =====
+IP-CIDR6,::1/128,no-resolve
+IP-CIDR6,fc00::/7,no-resolve
+IP-CIDR6,fe80::/10,no-resolve
+IP-CIDR6,ff00::/8,no-resolve
+
+# ===== 3. Local hostnames (Bonjour / .local discovery) =====
+DOMAIN-SUFFIX,local
+
+# ===== 4. Bing =====
+DOMAIN-SUFFIX,bing.com
+DOMAIN-SUFFIX,bing.net
+
+# ===== 5. Chinese mainland apps =====
+# Bilibili
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,biliapi.net
+
+# Douyin / ByteDance domestic
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,bytecdn.cn
+DOMAIN-SUFFIX,pstatp.com
+
+# QQ
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,qpic.cn
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,gtimg.cn
+
+# WeChat
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,wx.qq.com
+DOMAIN-SUFFIX,weixin.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixinbridge.com
+
+# Alipay
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
+
+# JD
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,3.cn
+
+# Taobao / Tmall
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,tmall.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,taobaocdn.com
+
+# Xianyu
+DOMAIN-SUFFIX,goofish.com
+
+# Meituan
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+
+# Dianping
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,dpfile.com
+
+# Amap
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
+
+# NetEase Cloud Music
+DOMAIN-SUFFIX,music.163.com
+DOMAIN-SUFFIX,163yun.com
+DOMAIN-SUFFIX,music.126.net
+
+# DeepSeek
+DOMAIN-SUFFIX,deepseek.com
+
+# Kimi
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,moonshot.cn
+
+# Youdao
+DOMAIN-SUFFIX,youdao.com
