@@ -1,9 +1,19 @@
 # NAME: proxy
 # DESC: overseas services that should always go through PROXY
+#       (Google search, ChatGPT, YouTube, X, GitHub ...)
 # TYPE: Shadowrocket remote rule set
-# USE:  RULE-SET,https://raw.githubusercontent.com/<USER>/shadowrocket-rules/main/proxy.list,PROXY
+# USE:  RULE-SET,https://raw.githubusercontent.com/BeichuanNa/shadowrocket-rules/main/proxy.list,PROXY
 # NOTE: one rule per line, "TYPE,value"; no policy name inside this file
 # UPDATED: 2026-12-06
+
+# ===== Google Search =====
+# google.com also covers translate.google.com / gemini.google.com listed below
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.com.hk
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,googleusercontent.com
 
 # ===== ChatGPT / OpenAI =====
 DOMAIN-SUFFIX,chatgpt.com
