@@ -12,7 +12,11 @@
 | 文件 | 内容 | 条目数 | 配置中绑定的策略 |
 | --- | --- | --- | --- |
 | `direct.list` | 局域网 / LocalSend、Bing、B 站、抖音、微信、支付宝、淘宝、美团、高德、网易云音乐、DeepSeek、Kimi、有道等 | 60 | `DIRECT` |
-| `proxy.list` | ChatGPT、Pixiv、X、Instagram、YouTube、Twitch、Discord、Grok、PikPak、Patreon、TikTok、LINE、WhatsApp、Telegram、Gemini、GitHub、Google 翻译 | 70 | `PROXY` |
+| `proxy.list` | Google 搜索、ChatGPT、Pixiv、X、Instagram、YouTube、Twitch、Discord、Grok、PikPak、Patreon、TikTok、LINE、WhatsApp、Telegram、Gemini、GitHub、Google 翻译 | 76 | `PROXY` |
+
+> `google.com` 这条后缀已同时覆盖 `translate.google.com`、`gemini.google.com` 和
+> `youtubei.googleapis.com` 之外的 Google 子域；下面 Google 翻译、Gemini 里单独列出的条目
+> 只是方便阅读，重复不会影响匹配。
 
 两份文件互不重叠（没有同一个域名同时出现在两个文件里），所以它们之间谁在前都不影响结果，
 但都必须放在 `GEOIP,CN,DIRECT`、`FINAL` 这类兜底规则**之前**。
