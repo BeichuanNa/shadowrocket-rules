@@ -1,7 +1,7 @@
 # NAME: direct
 # DESC: LAN / LocalSend / Bing / Chinese mainland apps -> DIRECT
 # TYPE: Shadowrocket remote rule set
-# USE:  RULE-SET,https://raw.githubusercontent.com/<USER>/shadowrocket-rules/main/direct.list,DIRECT
+# USE:  RULE-SET,https://raw.githubusercontent.com/BeichuanNa/shadowrocket-rules/main/direct.list,DIRECT
 # NOTE: one rule per line, "TYPE,value[,no-resolve]"; no policy name inside this file
 # UPDATED: 2026-12-06
 
